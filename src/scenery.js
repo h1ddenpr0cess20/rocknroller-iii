@@ -1,7 +1,7 @@
-import { createExit as exit } from 'madness-engine/venue/scenery';
-import { bill } from 'madness-engine/textures/venue';
+import { createExit as exit } from 'madness-classics/venue/scenery';
+import { bill } from 'madness-classics/textures/venue';
 
-export { createVenueMeshes } from 'madness-engine/venue/scenery';
+export { createVenueMeshes } from 'madness-classics/venue/scenery';
 
 // The tour's posters: the world tour, and the bands on the bill with it.
 bill({

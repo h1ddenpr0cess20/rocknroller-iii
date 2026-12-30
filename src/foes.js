@@ -1,6 +1,6 @@
 import { CAST } from './models/cast/index.js';
 import { isBaked, ready } from './models/library.js';
-import { createFoeMeshes } from 'madness-engine/venue/foemesh';
+import { createFoeMeshes } from 'madness-classics/venue/foemesh';
 
 /**
  * Who is in the way: the annoying people you meet on a world tour, the
@@ -100,7 +100,7 @@ export const FOES = Object.freeze({
   superfan: { name: 'The Superfan', blurb: 'Has been to every show of the tour. Has your face on his arm. Moves on the beat, like you taught him.', move: 'walk', toughness: 10, power: 12, hype: 1500, radius: 1.04, speed: 1.8, boss: true, hp: 70, tactic: 'tempo' },
 });
 
-export { BOARD_DETAIL, FLIGHT, KNOCKED_OUT, STRIKE } from 'madness-engine/venue/foemesh';
+export { BOARD_DETAIL, FLIGHT, KNOCKED_OUT, STRIKE } from 'madness-classics/venue/foemesh';
 
 /** A foe to look at: the engine's mesh, with this tour's roster and cast. */
 export const { createFoeMesh } = createFoeMeshes({ foes: FOES, cast: CAST, isBaked, ready });
