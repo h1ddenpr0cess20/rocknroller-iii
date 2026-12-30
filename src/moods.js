@@ -1,13 +1,13 @@
-import alps from 'madness-engine/moods/alps';
-import egypt from 'madness-engine/moods/egypt';
-import london from 'madness-engine/moods/london';
-import newyork from 'madness-engine/moods/newyork';
-import paris from 'madness-engine/moods/paris';
-import rio from 'madness-engine/moods/rio';
-import spain from 'madness-engine/moods/spain';
-import sydney from 'madness-engine/moods/sydney';
-import tokyo from 'madness-engine/moods/tokyo';
-import venice from 'madness-engine/moods/venice';
+import alps from 'madness-classics/moods/alps';
+import egypt from 'madness-classics/moods/egypt';
+import london from 'madness-classics/moods/london';
+import newyork from 'madness-classics/moods/newyork';
+import paris from 'madness-classics/moods/paris';
+import rio from 'madness-classics/moods/rio';
+import spain from 'madness-classics/moods/spain';
+import sydney from 'madness-classics/moods/sydney';
+import tokyo from 'madness-classics/moods/tokyo';
+import venice from 'madness-classics/moods/venice';
 
 /**
  * Each stop's mood, in the order of the tour (`venues/index.js`): its
